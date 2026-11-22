@@ -5,81 +5,25 @@
       "location": "Amsterdam",
       "country": "NL",
       "country_name": "Netherlands",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "atl": {
       "location": "Atlanta",
       "country": "US",
       "country_name": "United States",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "blr": {
       "location": "Bangalore",
       "country": "IN",
       "country_name": "India",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "ord": {
       "location": "Chicago",
       "country": "US",
       "country_name": "United States",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "dfw": {
       "location": "Dallas",
@@ -91,41 +35,13 @@
       "location": "Delhi NCR",
       "country": "IN",
       "country_name": "India",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "fra": {
       "location": "Frankfurt",
       "country": "DE",
       "country_name": "Germany",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "hnl": {
       "location": "Honolulu",
@@ -143,41 +59,13 @@
       "location": "London",
       "country": "GB",
       "country_name": "United Kingdom",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "lax": {
       "location": "Los Angeles",
       "country": "US",
       "country_name": "United States",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "mad": {
       "location": "Madrid",
@@ -225,21 +113,7 @@
       "location": "New Jersey",
       "country": "US",
       "country_name": "United States",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "itm": {
       "location": "Osaka",
@@ -270,19 +144,6 @@
       "country": "US",
       "country_name": "United States",
       "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        },
         {
           "id": "66e76ec7-0c0b-4785-a083-6b279d4bcdff",
           "subject": "NVMe Storage Infrastructure Maintenance - 2026-11-23 19:00:00 UTC",
@@ -328,61 +189,19 @@
       "location": "Seoul",
       "country": "KR",
       "country_name": "Korea, Republic of",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "sjc": {
       "location": "Silicon Valley",
       "country": "US",
       "country_name": "United States",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "sgp": {
       "location": "Singapore",
       "country": "SG",
       "country_name": "Singapore",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "sto": {
       "location": "Stockholm",
@@ -394,21 +213,7 @@
       "location": "Sydney",
       "country": "AU",
       "country_name": "Australia",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "tlv": {
       "location": "Tel Aviv",
@@ -420,21 +225,7 @@
       "location": "Tokyo",
       "country": "JP",
       "country_name": "Japan",
-      "alerts": [
-        {
-          "id": "3facebf0-9e95-4b99-961d-2a9690dc797a",
-          "subject": "Service Disruption: Container Registry",
-          "status": "resolved",
-          "start_date": "2026-11-19T16:49:09+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-19T16:49:09+00:00",
-              "message": "We are currently investigating an issue affecting Vultr Container Registry. Customers may be unable to access the service. Our engineering team is actively working on this and we will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
+      "alerts": []
     },
     "yto": {
       "location": "Toronto",
