@@ -1,26 +1,6 @@
 {
   "service_alerts": [],
   "regions": {
-    "global": {
-      "location": "All Locations",
-      "country": "ALL",
-      "country_name": "Global",
-      "alerts": [
-        {
-          "id": "d1ec9afe-146f-40b7-8f64-10437209c072",
-          "subject": "Platform Monitoring Interruption – Incorrect Instance Status",
-          "status": "resolved",
-          "start_date": "2026-11-22T19:30:39+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-11-22T19:30:39+00:00",
-              "message": "We are currently experiencing a platform interruption that may cause some instances to incorrectly appear as offline or unavailable. This issue may also affect the deployment of new instances and other resources.\r\n\r\nExisting customer instances remain operational and accessible, and customers can continue using their deployed services normally.\r\n\r\nOur Engineering team is actively investigating the issue and working to restore normal platform functionality.\r\n\r\nWe apologize for any inconvenience and will provide updates as more information becomes available."
-            }
-          ]
-        }
-      ]
-    },
     "ams": {
       "location": "Amsterdam",
       "country": "NL",
