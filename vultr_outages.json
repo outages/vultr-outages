@@ -167,10 +167,14 @@
         {
           "id": "3322d1ce-412e-40aa-ad10-8b79447ee070",
           "subject": "NVMe Storage Infrastructure Maintenance - 2026-12-01 19:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-11-23T17:14:57+00:00",
-          "updated_at": "",
+          "updated_at": "2026-12-02T16:17:34+00:00",
           "entries": [
+            {
+              "updated_at": "2026-12-02T16:17:34+00:00",
+              "message": "This maintenance window is now complete."
+            },
             {
               "updated_at": "2026-11-23T17:14:57+00:00",
               "message": "Event Type: NVMe Storage Infrastructure Maintenance\r\nStart Time: 2026-12-01 19:00:00 UTC\r\nEnd Time: 2026-12-02 03:00:00 UTC\r\n\r\nOur Cloud Storage team will be performing upgrades to our Seattle NVMe Storage infrastructure starting at 2026-12-01 19:00:00 UTC.\r\n\r\nThis work is expected to have low impact.\r\n\r\nDuring this maintenance window, the following Storage products may temporarily have lower performance:\r\n\r\n- NVMe Vultr Block Storage\r\n- NVMe Vultr Object Storage\r\n- Vultr Filesystem\r\n- Vultr Storage Gateway\r\n\r\nDuring this maintenance window, access to instances of the following Storage products may become unavailable for a short period of time:\r\n\r\n- Vultr Storage Gateway"
@@ -180,10 +184,14 @@
         {
           "id": "3322d1ce-412e-40aa-ad10-8b79447ee070",
           "subject": "NVMe Storage Infrastructure Maintenance - 2026-12-01 19:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-11-23T17:14:57+00:00",
-          "updated_at": "",
+          "updated_at": "2026-12-02T16:17:34+00:00",
           "entries": [
+            {
+              "updated_at": "2026-12-02T16:17:34+00:00",
+              "message": "This maintenance window is now complete."
+            },
             {
               "updated_at": "2026-11-23T17:14:57+00:00",
               "message": "Event Type: NVMe Storage Infrastructure Maintenance\r\nStart Time: 2026-12-01 19:00:00 UTC\r\nEnd Time: 2026-12-02 03:00:00 UTC\r\n\r\nOur Cloud Storage team will be performing upgrades to our Seattle NVMe Storage infrastructure starting at 2026-12-01 19:00:00 UTC.\r\n\r\nThis work is expected to have low impact.\r\n\r\nDuring this maintenance window, the following Storage products may temporarily have lower performance:\r\n\r\n- NVMe Vultr Block Storage\r\n- NVMe Vultr Object Storage\r\n- Vultr Filesystem\r\n- Vultr Storage Gateway\r\n\r\nDuring this maintenance window, access to instances of the following Storage products may become unavailable for a short period of time:\r\n\r\n- Vultr Storage Gateway"
@@ -193,10 +201,14 @@
         {
           "id": "3322d1ce-412e-40aa-ad10-8b79447ee070",
           "subject": "NVMe Storage Infrastructure Maintenance - 2026-12-01 19:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-11-23T17:14:57+00:00",
-          "updated_at": "",
+          "updated_at": "2026-12-02T16:17:34+00:00",
           "entries": [
+            {
+              "updated_at": "2026-12-02T16:17:34+00:00",
+              "message": "This maintenance window is now complete."
+            },
             {
               "updated_at": "2026-11-23T17:14:57+00:00",
               "message": "Event Type: NVMe Storage Infrastructure Maintenance\r\nStart Time: 2026-12-01 19:00:00 UTC\r\nEnd Time: 2026-12-02 03:00:00 UTC\r\n\r\nOur Cloud Storage team will be performing upgrades to our Seattle NVMe Storage infrastructure starting at 2026-12-01 19:00:00 UTC.\r\n\r\nThis work is expected to have low impact.\r\n\r\nDuring this maintenance window, the following Storage products may temporarily have lower performance:\r\n\r\n- NVMe Vultr Block Storage\r\n- NVMe Vultr Object Storage\r\n- Vultr Filesystem\r\n- Vultr Storage Gateway\r\n\r\nDuring this maintenance window, access to instances of the following Storage products may become unavailable for a short period of time:\r\n\r\n- Vultr Storage Gateway"
@@ -206,10 +218,14 @@
         {
           "id": "3322d1ce-412e-40aa-ad10-8b79447ee070",
           "subject": "NVMe Storage Infrastructure Maintenance - 2026-12-01 19:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-11-23T17:14:57+00:00",
-          "updated_at": "",
+          "updated_at": "2026-12-02T16:17:34+00:00",
           "entries": [
+            {
+              "updated_at": "2026-12-02T16:17:34+00:00",
+              "message": "This maintenance window is now complete."
+            },
             {
               "updated_at": "2026-11-23T17:14:57+00:00",
               "message": "Event Type: NVMe Storage Infrastructure Maintenance\r\nStart Time: 2026-12-01 19:00:00 UTC\r\nEnd Time: 2026-12-02 03:00:00 UTC\r\n\r\nOur Cloud Storage team will be performing upgrades to our Seattle NVMe Storage infrastructure starting at 2026-12-01 19:00:00 UTC.\r\n\r\nThis work is expected to have low impact.\r\n\r\nDuring this maintenance window, the following Storage products may temporarily have lower performance:\r\n\r\n- NVMe Vultr Block Storage\r\n- NVMe Vultr Object Storage\r\n- Vultr Filesystem\r\n- Vultr Storage Gateway\r\n\r\nDuring this maintenance window, access to instances of the following Storage products may become unavailable for a short period of time:\r\n\r\n- Vultr Storage Gateway"
