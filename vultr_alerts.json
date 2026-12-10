@@ -1,6 +1,244 @@
 {
   "service_alerts": [
     {
+      "id": "e6947db2-9e13-4938-ade9-be552e753745",
+      "region": "nrt",
+      "subject": "Tokyo VPC Scheduled Maintenance - 2026-12-16 17:15:00 UTC",
+      "start_date": "2026-12-10T08:49:03+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:49:03+00:00",
+          "message": "We are performing system changes in the Tokyo location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 17:15:00 UTC\r\nEnd Time: 2026-12-16 18:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Tokyo may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "a627ea7a-ce2e-4d26-a175-32b988cb0c72",
+      "region": "sgp",
+      "subject": "Singapore VPC Scheduled Maintenance - 2026-12-16 17:00:00 UTC",
+      "start_date": "2026-12-10T08:48:50+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:48:50+00:00",
+          "message": "We are performing system changes in the Singapore location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 17:00:00 UTC\r\nEnd Time: 2026-12-16 18:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Singapore may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "8219a8eb-ed49-49bc-b355-083b8511ec9a",
+      "region": "syd",
+      "subject": "Sydney VPC Scheduled Maintenance - 2026-12-16 13:00:00 UTC",
+      "start_date": "2026-12-10T08:48:31+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:48:31+00:00",
+          "message": "We are performing system changes in the Sydney location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 13:00:00 UTC\r\nEnd Time: 2026-12-16 14:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Sydney may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "afe8b5d8-3f5e-40d0-989c-93afa6a392cb",
+      "region": "sjc",
+      "subject": "Silicon Valley VPC Scheduled Maintenance - 2026-12-16 09:30:00 UTC",
+      "start_date": "2026-12-10T08:48:20+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:48:20+00:00",
+          "message": "We are performing system changes in the Silicon Valley location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 09:30:00 UTC\r\nEnd Time: 2026-12-16 10:30:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Silicon Valley may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "8c8dbf73-d53a-4e7a-8a39-19c1614500c5",
+      "region": "sea",
+      "subject": "Seattle VPC Scheduled Maintenance - 2026-12-16 09:15:00 UTC",
+      "start_date": "2026-12-10T08:48:09+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:48:09+00:00",
+          "message": "We are performing system changes in the Seattle location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 09:15:00 UTC\r\nEnd Time: 2026-12-16 10:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Seattle may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "99c813a9-7f0b-455e-a717-c5743acdeb41",
+      "region": "lax",
+      "subject": "Los Angeles VPC Scheduled Maintenance - 2026-12-16 09:00:00 UTC",
+      "start_date": "2026-12-10T08:47:56+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:47:56+00:00",
+          "message": "We are performing system changes in the Los Angeles location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 09:00:00 UTC\r\nEnd Time: 2026-12-16 10:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Los Angeles may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "c201c93c-f04a-4e17-ac3d-539ffab1172b",
+      "region": "dfw",
+      "subject": "Dallas VPC Scheduled Maintenance - 2026-12-16 07:15:00 UTC",
+      "start_date": "2026-12-10T08:47:44+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:47:44+00:00",
+          "message": "We are performing system changes in the Dallas location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 07:15:00 UTC\r\nEnd Time: 2026-12-16 08:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Dallas may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "f0b94c9b-37e7-47c6-ad5f-e720f0a5c2d7",
+      "region": "ord",
+      "subject": "Chicago VPC Scheduled Maintenance - 2026-12-16 07:00:00 UTC",
+      "start_date": "2026-12-10T08:47:32+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:47:32+00:00",
+          "message": "We are performing system changes in the Chicago location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 07:00:00 UTC\r\nEnd Time: 2026-12-16 08:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Chicago may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "d1c4d015-04d8-4cd1-b636-04a716e974f7",
+      "region": "ewr",
+      "subject": "New Jersey VPC Scheduled Maintenance - 2026-12-16 06:30:00 UTC",
+      "start_date": "2026-12-10T08:47:19+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:47:19+00:00",
+          "message": "We are performing system changes in the New Jersey location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 06:30:00 UTC\r\nEnd Time: 2026-12-16 07:30:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in New Jersey may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "5ca969db-5739-426c-8a7a-4d19ef1aa911",
+      "region": "mia",
+      "subject": "Miami VPC Scheduled Maintenance - 2026-12-16 06:15:00 UTC",
+      "start_date": "2026-12-10T08:47:00+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:47:00+00:00",
+          "message": "We are performing system changes in the Miami location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 06:15:00 UTC\r\nEnd Time: 2026-12-16 07:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Miami may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "5524e395-3733-47b6-b9ac-64ba2a313432",
+      "region": "atl",
+      "subject": "Atlanta VPC Scheduled Maintenance - 2026-12-16 06:00:00 UTC",
+      "start_date": "2026-12-10T08:46:48+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:46:48+00:00",
+          "message": "We are performing system changes in the Atlanta location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 06:00:00 UTC\r\nEnd Time: 2026-12-16 07:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Atlanta may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "e1684f85-f1bb-4090-8ad9-fe5b296cb16b",
+      "region": "cdg",
+      "subject": "Paris VPC Scheduled Maintenance - 2026-12-16 04:00:00 UTC",
+      "start_date": "2026-12-10T08:46:36+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:46:36+00:00",
+          "message": "We are performing system changes in the Paris location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 04:00:00 UTC\r\nEnd Time: 2026-12-16 05:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Paris may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "d386ceb7-c6d7-4b5c-b61b-1a204466da3b",
+      "region": "lhr",
+      "subject": "London VPC Scheduled Maintenance - 2026-12-16 03:45:00 UTC",
+      "start_date": "2026-12-10T08:46:21+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:46:21+00:00",
+          "message": "We are performing system changes in the London location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 03:45:00 UTC\r\nEnd Time: 2026-12-16 04:45:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in London may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "4c999cf8-46bb-45a5-9645-60e0c9e74ad3",
+      "region": "fra",
+      "subject": "Frankfurt VPC Scheduled Maintenance - 2026-12-16 03:30:00 UTC",
+      "start_date": "2026-12-10T08:46:07+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:46:07+00:00",
+          "message": "We are performing system changes in the Frankfurt location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 03:30:00 UTC\r\nEnd Time: 2026-12-16 04:30:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Frankfurt may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "7ad50f4c-3d4e-4d05-84ed-6d8d72909c8c",
+      "region": "ams",
+      "subject": "Amsterdam VPC Scheduled Maintenance - 2026-12-16 03:15:00 UTC",
+      "start_date": "2026-12-10T08:45:47+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T08:45:47+00:00",
+          "message": "We are performing system changes in the Amsterdam location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 03:15:00 UTC\r\nEnd Time: 2026-12-16 04:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Amsterdam may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+        }
+      ]
+    },
+    {
+      "id": "d68bdcce-e2f7-4075-a752-1c97cdfd6f3f",
+      "region": "mia",
+      "subject": "Miami Network Outage",
+      "start_date": "2026-12-10T06:34:55+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T06:34:55+00:00",
+          "message": "We are currently addressing an issue affecting services in our Miami location. Our network engineers are working with onsite technicians to identify the cause and restore affected services as quickly as possible."
+        }
+      ]
+    },
+    {
+      "id": "26d16c20-abe7-433d-b1ae-9777f0d9a9bd",
+      "region": "global",
+      "subject": "All Image Storage Outage - 2026-12-10",
+      "start_date": "2026-12-10T05:17:30+00:00",
+      "updated_at": "",
+      "status": "resolved",
+      "entries": [
+        {
+          "updated_at": "2026-12-10T05:17:30+00:00",
+          "message": "Event Type: Service Degraded Performance and Availability\r\n\r\nOur Cloud Storage team is investigating a partial outage scenario with our Image and HDD Block Storage infrastructure. The following services may be impacted by this event:\r\n\r\n- VPS and Bare Metal deploys\r\n- Snapshots\r\n- Auto-backups\r\n- Custom ISOs\r\n- HDD Block Storage\r\n\r\nWe are working quickly to restore service to its optimal state."
+        }
+      ]
+    },
+    {
       "id": "6ac17af1-b0bd-4778-8ab6-aeb545dad5f0",
       "region": "global",
       "subject": "Maintenance Window: 12/15/2026, 1300-1500 UTC (Expected duration: 2 hours)",
