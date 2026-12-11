@@ -7,6 +7,19 @@
       "country_name": "Global",
       "alerts": [
         {
+          "id": "7c16a80b-caea-4386-89fd-9defef9bcbc8",
+          "subject": "VNC Access Outage",
+          "status": "ongoing",
+          "start_date": "2026-12-11T17:50:25+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-11T17:50:25+00:00",
+              "message": "We are aware of the current issues relating to the VNC console not being accessible at this time.\r\n\r\nOur engineering team is currently working to restore VNC console access as quickly as possible."
+            }
+          ]
+        },
+        {
           "id": "26d16c20-abe7-433d-b1ae-9777f0d9a9bd",
           "subject": "All Image Storage Outage - 2026-12-10",
           "status": "resolved",
