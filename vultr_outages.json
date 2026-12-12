@@ -7,6 +7,19 @@
       "country_name": "Global",
       "alerts": [
         {
+          "id": "cb913224-5df7-4c60-98d7-af506762a764",
+          "subject": "New Account Registration Outage",
+          "status": "ongoing",
+          "start_date": "2026-12-12T10:24:28+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-12T10:24:28+00:00",
+              "message": "Our team is aware of the current issues relating to new account registration.\r\n\r\nOur engineering team is currently working to restore our new account registration service as quickly as possible."
+            }
+          ]
+        },
+        {
           "id": "7c16a80b-caea-4386-89fd-9defef9bcbc8",
           "subject": "VNC Access Outage",
           "status": "ongoing",
@@ -16,19 +29,6 @@
             {
               "updated_at": "2026-12-11T17:50:25+00:00",
               "message": "We are aware of the current issues relating to the VNC console not being accessible at this time.\r\n\r\nOur engineering team is currently working to restore VNC console access as quickly as possible."
-            }
-          ]
-        },
-        {
-          "id": "26d16c20-abe7-433d-b1ae-9777f0d9a9bd",
-          "subject": "All Image Storage Outage - 2026-12-10",
-          "status": "resolved",
-          "start_date": "2026-12-10T05:17:30+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-12-10T05:17:30+00:00",
-              "message": "Event Type: Service Degraded Performance and Availability\r\n\r\nOur Cloud Storage team is investigating a partial outage scenario with our Image and HDD Block Storage infrastructure. The following services may be impacted by this event:\r\n\r\n- VPS and Bare Metal deploys\r\n- Snapshots\r\n- Auto-backups\r\n- Custom ISOs\r\n- HDD Block Storage\r\n\r\nWe are working quickly to restore service to its optimal state."
             }
           ]
         },
