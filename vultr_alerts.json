@@ -1,26 +1,12 @@
 {
   "service_alerts": [
     {
-      "id": "cb913224-5df7-4c60-98d7-af506762a764",
-      "region": "global",
-      "subject": "New Account Registration Outage",
-      "start_date": "2026-12-12T10:24:28+00:00",
-      "updated_at": "",
-      "status": "ongoing",
-      "entries": [
-        {
-          "updated_at": "2026-12-12T10:24:28+00:00",
-          "message": "Our team is aware of the current issues relating to new account registration.\r\n\r\nOur engineering team is currently working to restore our new account registration service as quickly as possible."
-        }
-      ]
-    },
-    {
       "id": "7c16a80b-caea-4386-89fd-9defef9bcbc8",
       "region": "global",
       "subject": "VNC Access Outage",
       "start_date": "2026-12-11T17:50:25+00:00",
       "updated_at": "",
-      "status": "ongoing",
+      "status": "resolved",
       "entries": [
         {
           "updated_at": "2026-12-11T17:50:25+00:00",
@@ -249,20 +235,6 @@
         {
           "updated_at": "2026-12-10T08:45:47+00:00",
           "message": "We are performing system changes in the Amsterdam location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 03:15:00 UTC\r\nEnd Time: 2026-12-16 04:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Amsterdam may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
-        }
-      ]
-    },
-    {
-      "id": "d68bdcce-e2f7-4075-a752-1c97cdfd6f3f",
-      "region": "mia",
-      "subject": "Miami Network Outage",
-      "start_date": "2026-12-10T06:34:55+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-10T06:34:55+00:00",
-          "message": "We are currently addressing an issue affecting services in our Miami location. Our network engineers are working with onsite technicians to identify the cause and restore affected services as quickly as possible."
         }
       ]
     },
