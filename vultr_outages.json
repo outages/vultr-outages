@@ -7,19 +7,6 @@
       "country_name": "Global",
       "alerts": [
         {
-          "id": "7c16a80b-caea-4386-89fd-9defef9bcbc8",
-          "subject": "VNC Access Outage",
-          "status": "resolved",
-          "start_date": "2026-12-11T17:50:25+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-12-11T17:50:25+00:00",
-              "message": "We are aware of the current issues relating to the VNC console not being accessible at this time.\r\n\r\nOur engineering team is currently working to restore VNC console access as quickly as possible."
-            }
-          ]
-        },
-        {
           "id": "6ac17af1-b0bd-4778-8ab6-aeb545dad5f0",
           "subject": "Maintenance Window: 12/15/2026, 1300-1500 UTC (Expected duration: 2 hours)",
           "status": "ongoing",
@@ -85,6 +72,19 @@
       "country": "US",
       "country_name": "United States",
       "alerts": [
+        {
+          "id": "fa2dac37-f0d9-4677-a465-aff7ceb9ce9a",
+          "subject": "Partial Outage",
+          "status": "ongoing",
+          "start_date": "2026-12-15T02:07:20+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-15T02:07:20+00:00",
+              "message": "An outage or maintenance window is affecting a subset of users in this region. Detailed outage information is available in the customer portal if this event is impacting your resources."
+            }
+          ]
+        },
         {
           "id": "f0b94c9b-37e7-47c6-ad5f-e720f0a5c2d7",
           "subject": "Chicago VPC Scheduled Maintenance - 2026-12-16 07:00:00 UTC",
@@ -341,6 +341,19 @@
             {
               "updated_at": "2026-12-10T08:48:09+00:00",
               "message": "We are performing system changes in the Seattle location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 09:15:00 UTC\r\nEnd Time: 2026-12-16 10:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Seattle may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
+            }
+          ]
+        },
+        {
+          "id": "5b5d409e-2b00-4d46-af21-6d89622f753c",
+          "subject": "Seattle Scheduled Maintenance - 2026-12-16",
+          "status": "ongoing",
+          "start_date": "2026-12-10T00:00:58+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-10T00:00:58+00:00",
+              "message": "Event Type: Network Upgrade\r\n\r\nWe are performing system changes in the Seattle location during the following scheduled maintenance window. \r\n\r\nStart Time: 2026-12-16 08:00:00 UTC\r\nEnd Time: 2026-12-16 12:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to reduce impact to customer infrastructure. Our engineers make every effort to minimize system impact, however, network reachability to Seattle instances may be affected for some, or all, of the scheduled maintenance window as we perform this work. While it’s important to be aware of start and end times of the maintenance window, due to our redundant network architecture, our engineers expect that you may see little to no impact at all while the work is performed."
             }
           ]
         }
