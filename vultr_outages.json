@@ -9,7 +9,7 @@
         {
           "id": "6ac17af1-b0bd-4778-8ab6-aeb545dad5f0",
           "subject": "Maintenance Window: 12/15/2026, 1300-1500 UTC (Expected duration: 2 hours)",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-01T17:32:15+00:00",
           "updated_at": "",
           "entries": [
@@ -72,19 +72,6 @@
       "country": "US",
       "country_name": "United States",
       "alerts": [
-        {
-          "id": "fa2dac37-f0d9-4677-a465-aff7ceb9ce9a",
-          "subject": "Partial Outage",
-          "status": "ongoing",
-          "start_date": "2026-12-15T02:07:20+00:00",
-          "updated_at": "",
-          "entries": [
-            {
-              "updated_at": "2026-12-15T02:07:20+00:00",
-              "message": "An outage or maintenance window is affecting a subset of users in this region. Detailed outage information is available in the customer portal if this event is impacting your resources."
-            }
-          ]
-        },
         {
           "id": "f0b94c9b-37e7-47c6-ad5f-e720f0a5c2d7",
           "subject": "Chicago VPC Scheduled Maintenance - 2026-12-16 07:00:00 UTC",
