@@ -216,7 +216,7 @@
       "subject": "Amsterdam VPC Scheduled Maintenance - 2026-12-16 03:15:00 UTC",
       "start_date": "2026-12-10T08:45:47+00:00",
       "updated_at": "",
-      "status": "ongoing",
+      "status": "resolved",
       "entries": [
         {
           "updated_at": "2026-12-10T08:45:47+00:00",
