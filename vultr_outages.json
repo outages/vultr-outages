@@ -49,7 +49,7 @@
         {
           "id": "5524e395-3733-47b6-b9ac-64ba2a313432",
           "subject": "Atlanta VPC Scheduled Maintenance - 2026-12-16 06:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:46:48+00:00",
           "updated_at": "",
           "entries": [
@@ -75,7 +75,7 @@
         {
           "id": "f0b94c9b-37e7-47c6-ad5f-e720f0a5c2d7",
           "subject": "Chicago VPC Scheduled Maintenance - 2026-12-16 07:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:47:32+00:00",
           "updated_at": "",
           "entries": [
@@ -95,7 +95,7 @@
         {
           "id": "c201c93c-f04a-4e17-ac3d-539ffab1172b",
           "subject": "Dallas VPC Scheduled Maintenance - 2026-12-16 07:15:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:47:44+00:00",
           "updated_at": "",
           "entries": [
@@ -121,7 +121,7 @@
         {
           "id": "4c999cf8-46bb-45a5-9645-60e0c9e74ad3",
           "subject": "Frankfurt VPC Scheduled Maintenance - 2026-12-16 03:30:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:46:07+00:00",
           "updated_at": "",
           "entries": [
@@ -153,7 +153,7 @@
         {
           "id": "d386ceb7-c6d7-4b5c-b61b-1a204466da3b",
           "subject": "London VPC Scheduled Maintenance - 2026-12-16 03:45:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:46:21+00:00",
           "updated_at": "",
           "entries": [
@@ -173,7 +173,7 @@
         {
           "id": "99c813a9-7f0b-455e-a717-c5743acdeb41",
           "subject": "Los Angeles VPC Scheduled Maintenance - 2026-12-16 09:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:47:56+00:00",
           "updated_at": "",
           "entries": [
@@ -211,7 +211,7 @@
         {
           "id": "6bbb971e-ed5d-4700-8c7e-b1e588e4bef3",
           "subject": "Mexico City Scheduled Maintenance - 2026-12-16",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T18:43:39+00:00",
           "updated_at": "",
           "entries": [
@@ -231,7 +231,7 @@
         {
           "id": "5ca969db-5739-426c-8a7a-4d19ef1aa911",
           "subject": "Miami VPC Scheduled Maintenance - 2026-12-16 06:15:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:47:00+00:00",
           "updated_at": "",
           "entries": [
@@ -263,7 +263,7 @@
         {
           "id": "d1c4d015-04d8-4cd1-b636-04a716e974f7",
           "subject": "New Jersey VPC Scheduled Maintenance - 2026-12-16 06:30:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:47:19+00:00",
           "updated_at": "",
           "entries": [
@@ -289,7 +289,7 @@
         {
           "id": "e1684f85-f1bb-4090-8ad9-fe5b296cb16b",
           "subject": "Paris VPC Scheduled Maintenance - 2026-12-16 04:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:46:36+00:00",
           "updated_at": "",
           "entries": [
@@ -321,7 +321,7 @@
         {
           "id": "8c8dbf73-d53a-4e7a-8a39-19c1614500c5",
           "subject": "Seattle VPC Scheduled Maintenance - 2026-12-16 09:15:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:48:09+00:00",
           "updated_at": "",
           "entries": [
@@ -334,7 +334,7 @@
         {
           "id": "5b5d409e-2b00-4d46-af21-6d89622f753c",
           "subject": "Seattle Scheduled Maintenance - 2026-12-16",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T00:00:58+00:00",
           "updated_at": "",
           "entries": [
@@ -360,7 +360,7 @@
         {
           "id": "afe8b5d8-3f5e-40d0-989c-93afa6a392cb",
           "subject": "Silicon Valley VPC Scheduled Maintenance - 2026-12-16 09:30:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:48:20+00:00",
           "updated_at": "",
           "entries": [
@@ -406,7 +406,7 @@
         {
           "id": "8219a8eb-ed49-49bc-b355-083b8511ec9a",
           "subject": "Sydney VPC Scheduled Maintenance - 2026-12-16 13:00:00 UTC",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-10T08:48:31+00:00",
           "updated_at": "",
           "entries": [
