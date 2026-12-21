@@ -6,7 +6,7 @@
       "subject": "Tokyo VPC Scheduled Maintenance - 2026-12-16 17:15:00 UTC",
       "start_date": "2026-12-10T08:49:03+00:00",
       "updated_at": "",
-      "status": "ongoing",
+      "status": "resolved",
       "entries": [
         {
           "updated_at": "2026-12-10T08:49:03+00:00",
@@ -20,7 +20,7 @@
       "subject": "Singapore VPC Scheduled Maintenance - 2026-12-16 17:00:00 UTC",
       "start_date": "2026-12-10T08:48:50+00:00",
       "updated_at": "",
-      "status": "ongoing",
+      "status": "resolved",
       "entries": [
         {
           "updated_at": "2026-12-10T08:48:50+00:00",
