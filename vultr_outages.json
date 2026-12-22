@@ -163,6 +163,19 @@
       "country_name": "Singapore",
       "alerts": [
         {
+          "id": "25b3c548-8cfe-45d7-a6a7-b1371b31baac",
+          "subject": "Singapore Network Outage",
+          "status": "ongoing",
+          "start_date": "2026-12-22T04:00:40+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-22T04:00:40+00:00",
+              "message": "We are currently addressing an issue affecting services in our Singapore location. Our network engineers are working with onsite technicians to identify the cause and restore affected services as quickly as possible."
+            }
+          ]
+        },
+        {
           "id": "a627ea7a-ce2e-4d26-a175-32b988cb0c72",
           "subject": "Singapore VPC Scheduled Maintenance - 2026-12-16 17:00:00 UTC",
           "status": "resolved",
