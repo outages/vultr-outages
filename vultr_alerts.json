@@ -15,6 +15,48 @@
       ]
     },
     {
+      "id": "c239ab44-37f1-4238-9cfe-8b4fcb7f79d0",
+      "region": "atl",
+      "subject": "Atlanta Scheduled Maintenance - 2027-01-19",
+      "start_date": "2026-12-16T19:09:46+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-16T19:09:46+00:00",
+          "message": "Event Type: Network Upgrade\r\n\r\nWe are performing system changes in the Atlanta location during the following scheduled maintenance window. \r\n\r\nStart Time: 2027-01-19 05:00:00 UTC\r\nEnd Time: 2027-01-19 09:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to reduce impact to customer infrastructure. Our engineers make every effort to minimize system impact, however, network reachability to Atlanta instances may be affected for some, or all, of the scheduled maintenance window as we perform this work. While it’s important to be aware of start and end times of the maintenance window, due to our redundant network architecture, our engineers expect that you may see little to no impact at all while the work is performed."
+        }
+      ]
+    },
+    {
+      "id": "358c6e61-e49a-4615-b4a7-187897a2d39e",
+      "region": "ord",
+      "subject": "Chicago Scheduled Maintenance - 2027-01-11",
+      "start_date": "2026-12-14T16:36:18+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-14T16:36:18+00:00",
+          "message": "Event Type: Network Upgrade\r\n\r\nWe are performing system changes in the Chicago location during the following scheduled maintenance window. \r\n\r\nStart Time: 2027-01-11 06:00:00 UTC\r\nEnd Time: 2027-01-11 10:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to reduce impact to customer infrastructure. Our engineers make every effort to minimize system impact, however, network reachability to Chicago instances may be affected for some, or all, of the scheduled maintenance window as we perform this work. While it’s important to be aware of start and end times of the maintenance window, due to our redundant network architecture, our engineers expect that you may see little to no impact at all while the work is performed."
+        }
+      ]
+    },
+    {
+      "id": "406341b1-b388-495e-a725-e245b41741f9",
+      "region": "sea",
+      "subject": "Seattle Scheduled Maintenance - 2027-01-05",
+      "start_date": "2026-12-14T16:28:16+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-14T16:28:16+00:00",
+          "message": "Event Type: Network Upgrade\r\n\r\nWe are performing system changes in the Seattle location during the following scheduled maintenance window. \r\n\r\nStart Time: 2027-01-05 08:00:00 UTC\r\nEnd Time: 2027-01-05 12:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to reduce impact to customer infrastructure. Our engineers make every effort to minimize system impact, however, network reachability to Seattle instances may be affected for some, or all, of the scheduled maintenance window as we perform this work. While it’s important to be aware of start and end times of the maintenance window, due to our redundant network architecture, our engineers expect that you may see little to no impact at all while the work is performed."
+        }
+      ]
+    },
+    {
       "id": "e6947db2-9e13-4938-ade9-be552e753745",
       "region": "nrt",
       "subject": "Tokyo VPC Scheduled Maintenance - 2026-12-16 17:15:00 UTC",
