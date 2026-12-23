@@ -1,6 +1,20 @@
 {
   "service_alerts": [
     {
+      "id": "d812c7c9-3675-48fd-a799-509e1ebc9977",
+      "region": "sgp",
+      "subject": "Singapore Object Storage Outage - 2026-12-23",
+      "start_date": "2026-12-23T09:41:37+00:00",
+      "updated_at": "",
+      "status": "ongoing",
+      "entries": [
+        {
+          "updated_at": "2026-12-23T09:41:37+00:00",
+          "message": "Event Type: Service Degraded Performance and Availability\r\n\r\nWe are currently addressing an issue affecting Object Storage in our Singapore location. Customers may see 503 errors or be unable to load their buckets. Our storage engineers are investigating and working to restore service as quickly as possible.\r\n\r\nWe will post updates here as more information becomes available. We apologize for the disruption."
+        }
+      ]
+    },
+    {
       "id": "25b3c548-8cfe-45d7-a6a7-b1371b31baac",
       "region": "sgp",
       "subject": "Singapore Network Outage",
@@ -53,34 +67,6 @@
         {
           "updated_at": "2026-12-14T16:28:16+00:00",
           "message": "Event Type: Network Upgrade\r\n\r\nWe are performing system changes in the Seattle location during the following scheduled maintenance window. \r\n\r\nStart Time: 2027-01-05 08:00:00 UTC\r\nEnd Time: 2027-01-05 12:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to reduce impact to customer infrastructure. Our engineers make every effort to minimize system impact, however, network reachability to Seattle instances may be affected for some, or all, of the scheduled maintenance window as we perform this work. While it’s important to be aware of start and end times of the maintenance window, due to our redundant network architecture, our engineers expect that you may see little to no impact at all while the work is performed."
-        }
-      ]
-    },
-    {
-      "id": "e6947db2-9e13-4938-ade9-be552e753745",
-      "region": "nrt",
-      "subject": "Tokyo VPC Scheduled Maintenance - 2026-12-16 17:15:00 UTC",
-      "start_date": "2026-12-10T08:49:03+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-10T08:49:03+00:00",
-          "message": "We are performing system changes in the Tokyo location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 17:15:00 UTC\r\nEnd Time: 2026-12-16 18:15:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Tokyo may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
-        }
-      ]
-    },
-    {
-      "id": "a627ea7a-ce2e-4d26-a175-32b988cb0c72",
-      "region": "sgp",
-      "subject": "Singapore VPC Scheduled Maintenance - 2026-12-16 17:00:00 UTC",
-      "start_date": "2026-12-10T08:48:50+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-10T08:48:50+00:00",
-          "message": "We are performing system changes in the Singapore location during the following scheduled maintenance window.\r\n\r\nStart Time: 2026-12-16 17:00:00 UTC\r\nEnd Time: 2026-12-16 18:00:00 UTC\r\n\r\nWe schedule higher impact maintenance events during off-peak times to maintain our ideal hosting environment. Our engineers make every effort to minimize system impact; however, VPC networks with multiple attached instances in Singapore may experience brief connectivity interruptions during the scheduled maintenance window as we perform network upgrades."
         }
       ]
     }
