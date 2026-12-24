@@ -220,7 +220,7 @@
         {
           "id": "25b3c548-8cfe-45d7-a6a7-b1371b31baac",
           "subject": "Singapore Network Outage",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-22T04:00:40+00:00",
           "updated_at": "",
           "entries": [
