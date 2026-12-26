@@ -15,20 +15,6 @@
       ]
     },
     {
-      "id": "25b3c548-8cfe-45d7-a6a7-b1371b31baac",
-      "region": "sgp",
-      "subject": "Singapore Network Outage",
-      "start_date": "2026-12-22T04:00:40+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-22T04:00:40+00:00",
-          "message": "We are currently addressing an issue affecting services in our Singapore location. Our network engineers are working with onsite technicians to identify the cause and restore affected services as quickly as possible."
-        }
-      ]
-    },
-    {
       "id": "c239ab44-37f1-4238-9cfe-8b4fcb7f79d0",
       "region": "atl",
       "subject": "Atlanta Scheduled Maintenance - 2027-01-19",
