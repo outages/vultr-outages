@@ -9,7 +9,7 @@
         {
           "id": "73f1255a-e78e-46e8-9358-f4ba4007d54b",
           "subject": "VKE Service Degraded Availability",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-28T13:20:37+00:00",
           "updated_at": "",
           "entries": [
@@ -227,7 +227,7 @@
         {
           "id": "d812c7c9-3675-48fd-a799-509e1ebc9977",
           "subject": "Singapore Object Storage Outage - 2026-12-23",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-23T09:41:37+00:00",
           "updated_at": "",
           "entries": [
