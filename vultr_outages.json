@@ -265,7 +265,7 @@
         {
           "id": "bfd2106f-4b5c-48ff-8472-fb337325f864",
           "subject": "Tokyo Outage",
-          "status": "ongoing",
+          "status": "resolved",
           "start_date": "2026-12-30T02:59:52+00:00",
           "updated_at": "",
           "entries": [
