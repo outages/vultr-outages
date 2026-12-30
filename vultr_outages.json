@@ -261,7 +261,21 @@
       "location": "Tokyo",
       "country": "JP",
       "country_name": "Japan",
-      "alerts": []
+      "alerts": [
+        {
+          "id": "bfd2106f-4b5c-48ff-8472-fb337325f864",
+          "subject": "Tokyo Outage",
+          "status": "ongoing",
+          "start_date": "2026-12-30T02:59:52+00:00",
+          "updated_at": "",
+          "entries": [
+            {
+              "updated_at": "2026-12-30T02:59:52+00:00",
+              "message": "We are investigating an issue on our Tokyo location affecting block storage in some instances. You may experience stalled disk I/O, or instances that fail to start or timeout on restart. \r\n\r\nOur team is actively working on this and will post updates as more information becomes available"
+            }
+          ]
+        }
+      ]
     },
     "yto": {
       "location": "Toronto",
