@@ -1,34 +1,6 @@
 {
   "service_alerts": [
     {
-      "id": "bfd2106f-4b5c-48ff-8472-fb337325f864",
-      "region": "nrt",
-      "subject": "Tokyo Outage",
-      "start_date": "2026-12-30T02:59:52+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-30T02:59:52+00:00",
-          "message": "We are investigating an issue on our Tokyo location affecting block storage in some instances. You may experience stalled disk I/O, or instances that fail to start or timeout on restart. \r\n\r\nOur team is actively working on this and will post updates as more information becomes available"
-        }
-      ]
-    },
-    {
-      "id": "73f1255a-e78e-46e8-9358-f4ba4007d54b",
-      "region": "global",
-      "subject": "VKE Service Degraded Availability",
-      "start_date": "2026-12-28T13:20:37+00:00",
-      "updated_at": "",
-      "status": "resolved",
-      "entries": [
-        {
-          "updated_at": "2026-12-28T13:20:37+00:00",
-          "message": "Event Type: Service Degraded Availability\r\n\r\nWe are currently investigating an issue affecting Vultr Kubernetes Engine (VKE). Customers may be unable to deploy new VKE clusters, and new deployments may fail or stay in a pending state. Existing clusters and their workloads are not believed to be affected at this time. Our engineers are actively investigating and working to restore service as quickly as possible."
-        }
-      ]
-    },
-    {
       "id": "c239ab44-37f1-4238-9cfe-8b4fcb7f79d0",
       "region": "atl",
       "subject": "Atlanta Scheduled Maintenance - 2027-01-19",
